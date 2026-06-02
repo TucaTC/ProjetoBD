@@ -1,0 +1,43 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 300px 1fr;
+    grid-template-areas: 
+        "topo"
+        "botoes";
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: 
+        "b_alunos b_professores b_matriculas b_cursos";
+    gap: 50px;
+    justify-items: center;
+}
+button {
+    display: flex;
+    width: 150px;
+    height: 50px;
+    background-color: #8C5B3E;
+    color: #BF9B7A;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align:center;
+    justify-content: center;
+    
+}button:hover {
+    background-color: #593E2E;
+}
+body {
+    background-color: #F2E6D8;
+}
+h1,  h2 {
+    font-family: "Archivo Black", sans-serif;
+    color: #555934;
+    text-align: center;
+}

@@ -1,14 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <a href="view/aluno.php">Alunos</a> 
-    <a href="view/professor.php">Professores</a> 
-    <a href="view/matricula.php">Matrículas</a>
-    <a href="view/curso.php">Cursos</a>
-</body>
+  <head>
+    <link rel='stylesheet' href="css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conexão com o Banco de Dados</title>
+  </head>
+  <body>
+    <div class="container">
+      <topo>
+        <center>
+            <h1>Bem-vindo ao Sistema de Gerenciamento Escolar</h1>
+            <h2>Escolha uma opção para gerenciar:</h2>
+        </center>
+      </topo>
+      <botoes>
+        <div class="button-container">
+          <b_alunos><button onclick="window.location.href='view/aluno.php'">Alunos</button></b_alunos>
+          <b_professores><button onclick="window.location.href='view/professor.php'">Professores</button></b_professores>
+          <b_matriculas><button onclick="window.location.href='view/matricula.php'">Matrículas</button></b_matriculas>
+          <b_cursos><button onclick="window.location.href='view/curso.php'">Cursos</button></b_cursos>
+        </div>
+      </botoes>
+    </div>
+  </body>
 </html>
